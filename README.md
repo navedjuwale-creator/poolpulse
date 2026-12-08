@@ -115,8 +115,24 @@ This prototype is limited to its configured pool and supported account layout. C
 - The current on-chain verification prototype supports one Meteora CPMM pool.
 - Alerts are not fraud, rug-pull or security-audit verdicts.
 
+## How CoinGecko API is used
+
+CoinGecko Onchain API is a core data source. `collect.py` retrieves pool details for the Solana pool addresses supplied in `data/solana-new-pools.json` and records timestamped observations. The analytics dashboard uses these observations to monitor reported liquidity and trading activity over time.
+
+The collector uses the `CG_API_KEY` environment variable. Pool discovery is not automated by this prototype.
+
+## How Solana is used
+
+PoolPulse uses read-only Solana mainnet RPC calls to inspect a configured Meteora CPMM pool and its vault accounts. The verification prototype checks account ownership, pool layout, token mints and vault balances, then compares an estimated vault value with external data sources.
+
+No wallet connection, signing, token transfer or transaction approval is required. The current verification implementation supports one configured Meteora CPMM pool only.
+
+## Hackathon build
+
+PoolPulse was developed as a prototype during the Long Tail hackathon build window (1–15 December 2026). The hackathon-period implementation brings together CoinGecko Onchain liquidity observations, historical monitoring, reserve-discontinuity warnings and a read-only Solana vault comparison. The public repository's first prototype commit is dated 8 December 2026.
+
 ## Data attribution
 
-On-chain market data is provided by CoinGecko. Other comparison data sources are identified in the dashboard.
+CoinGecko API data is attributed wherever displayed using the exact wording: **Data by CoinGecko API**. Other comparison data sources are identified in the dashboard.
 
 PoolPulse is an experimental monitoring and data-integrity prototype.
