@@ -105,6 +105,16 @@ It examines pool and vault account information and compares an RPC-derived vault
 
 This prototype is limited to its configured pool and supported account layout. Cross-source agreement is useful evidence, but does not independently prove asset ownership, redeemability or complete pool solvency.
 
+## Dashboard screenshots
+
+The following images show the PoolPulse dashboard generated from the recorded dataset.
+
+![PoolPulse dashboard screenshot 1](screenshots/poolpulse-overview.jpg)
+
+![PoolPulse dashboard screenshot 2](screenshots/poolpulse-alerts.jpg)
+
+![PoolPulse dashboard screenshot 3](screenshots/poolpulse-verification.jpg)
+
 ## Limitations
 
 - The tracked pool sample is selected, not all Solana launches.
