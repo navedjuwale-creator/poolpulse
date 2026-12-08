@@ -290,7 +290,7 @@ for investigation. Provider-reported reserves may require independent checks
 against on-chain vault balances and other data sources.
 A short observation span cannot establish survival. Missing values are not
 treated as zero. This is a tracked sample, not all Solana launches.
-<br><br><strong>CoinGecko data attribution:</strong> Data provided by CoinGecko.
+<br><br><strong>CoinGecko data attribution:</strong> Data by CoinGecko API
 </section>
 <footer>Generated locally from private snapshot files. Refresh with
 <code>python analytics_v2.py</code>. No API key is embedded in this dashboard.</footer>
