@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Private data and snapshots
+data/
+
+# Backups and logs
+*.bak
+*.log
+
+# Generated dashboards (review before publishing)
+dashboard.html
+dashboard-v2.html
