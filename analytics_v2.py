@@ -103,7 +103,11 @@ pools.sort(key=lambda p: (
 
 def money(v):
     v = number(v)
-    return "—" if v is None else "$" + format(v, ",.2f")
+    if v is None:
+        return "—"
+    if 0 < abs(v) < 0.01:
+        return "$" + format(v, ",.8f").rstrip("0").rstrip(".")
+    return "$" + format(v, ",.2f")
 
 def pct(v):
     return "—" if v is None else f"{v:+.2f}%"
